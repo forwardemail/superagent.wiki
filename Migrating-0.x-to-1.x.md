@@ -46,13 +46,15 @@ superagent
 .get('/foo')
 .end(function(err, res) {
   if (err) {
-    if (!res) {
-      // network error or timeout, no response
+    if (!err.response) {
+      // network error or timeout, no response sent
       return;
     }
 
-    // other HTTP error status responses
+    // other HTTP error status and responses
+    // err.response.body, etc can be used if you desire
     err.status === res.status;
+    err.response === res;
     return;
   }
 
