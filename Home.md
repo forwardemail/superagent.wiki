@@ -6,6 +6,6 @@
   - [superagent-cache](https://github.com/jpodwys/superagent-cache) -- transparent caching built into superagent
   - [superagent-as-promised](https://github.com/shimaore/superagent-as-promised) -- fluent Promises for superagent
   - [superagent-jsonp](https://github.com/lamp/superagent-jsonp) -- JSONP adaptor for superagent
-  - [superagent-global-end](https://github.com/kokokele/superagent-global-end) -- Monitor global superagent end
+  - [superagent-global](https://github.com/kokokele/superagent-global-end) -- Monitor global http beforeStart and end
 
 
